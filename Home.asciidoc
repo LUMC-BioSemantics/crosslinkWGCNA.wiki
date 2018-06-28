@@ -1,0 +1,3 @@
+Welcome to the wgcna wiki!
+
+The WGCNA web tool provides a user-friendly interface to the popular WGCNA package. Users are able to upload their data sets and subsequently apply the standard workflow steps using a project-based structure and an easy to navigate interface. Along the way, the tool provides multiple familiar visualizations such as the hierarchically clustered genes with color-coded clusters, a similar tree for the samples and sample traits, module-trait correlations, and more. In addition, the tool allows for integrating multiple WGCNA projects using a correlation-based approach. Both data and visualizations can be exported. 
